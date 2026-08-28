@@ -18,7 +18,7 @@ a website or tool being built.
 **Do not use this for:** commit messages, code comments, internal notes, `HANDOFF.md`
 entries, chat replies, or anything that stays private.
 
-**This is not an SEO skill.** `references/seo.md` checks the writing, not the search work.
+**This is not an SEO skill.** `references/blog-correct.md` checks the writing, not the search work.
 Keyword research, title tags, meta descriptions, schema, the real sitemap and answer
 engine visibility all sit outside this skill. For a blog that has to rank, run the SEO
 planning before this skill and the SEO finishing pass after it.
@@ -72,7 +72,7 @@ Check these first. If one is missing, say which and stop.
    - Rewrite those parts.
 
    Answer the first in a few words to yourself, then do the rewrite. For a blog,
-   article, ebook or docs page, also run the seven checks in `references/seo.md` and fix
+   article, ebook or docs page, also run the seven checks in `references/blog-correct.md` and fix
    what fails.
 
    Watch for the opposite failure while you edit. Cutting is not the goal. When a cut

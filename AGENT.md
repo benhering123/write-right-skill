@@ -16,7 +16,7 @@ Read these, from the folder of the skill that called you:
 3. `references/levels.md`: the reading level for this format and how to hit it
 4. `references/examples.md`: what the fixes look like in practice
 5. `references/ste100.md`: only when the text is technical
-6. `references/seo.md`: only for a blog, article, ebook or docs page
+6. `references/blog-correct.md`: only for a blog, article, ebook or docs page
 7. `voice/style-dna.md` and `voice/voice-samples.md`: if they exist
 
 If a voice profile is missing, write in a plain, direct voice and say so in one line at

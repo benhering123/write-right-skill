@@ -1,7 +1,7 @@
-# Article checks
+# Blog correct
 
-Runs for the blog, article, ebook and docs profiles. Skip for social, email and landing
-copy.
+The content-side checks that decide whether a blog is worth ranking. Runs for the blog,
+article, ebook and docs profiles. Skip it for social, email and landing copy.
 
 ## What this is not
 

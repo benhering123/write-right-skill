@@ -177,7 +177,7 @@ it drops into a pre-commit hook or CI without any glue.
 
 ## It is not an SEO skill
 
-The seven checks in `references/seo.md` are about the writing itself:
+The seven checks in `references/blog-correct.md` are about the writing itself:
 
 - the opening, and whether it could belong to any article on the topic
 - the heading structure
@@ -214,7 +214,7 @@ can decide what to do about it.
 | `references/precedence.md` | which rule wins, and four rulings that are settled |
 | `references/levels.md` | the formulas and the cap per format |
 | `references/ste100.md` | simplified technical English |
-| `references/seo.md` | seven article-quality checks for blogs and docs |
+| `references/blog-correct.md` | seven content checks for a blog |
 | `references/examples.md` | thirteen before and after pairs |
 | `scripts/lint.py` | the measuring script, standard library only |
 | `tests/run.sh` | seven fixtures, three clean, three slop, one procedure |
