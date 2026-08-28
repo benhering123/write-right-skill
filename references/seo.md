@@ -1,7 +1,31 @@
-# Search checks
+# Article checks
 
 Runs for the blog, article, ebook and docs profiles. Skip for social, email and landing
 copy.
+
+## What this is not
+
+This is not an SEO skill and it does not make a page rank on its own. These seven checks
+are about the writing: whether the opening earns attention, whether the headings follow a
+template, whether the piece has anything of its own to say, whether the keyword reads
+naturally, and whether the claims are sourced.
+
+Everything else that decides a ranking sits outside this skill and has to be done by
+something else, before and after the writing:
+
+| Not covered here | Where it belongs |
+|---|---|
+| Keyword research, search intent, choosing the target query | an SEO skill, before writing |
+| Title tag and meta description | an SEO skill, after writing |
+| URL slug and canonical | an SEO skill |
+| Schema markup: Article, FAQ, HowTo | an SEO skill |
+| The real sitemap, and which pages to link to | an SEO skill, after writing |
+| SERP analysis and what competing pages cover | an SEO skill, before writing |
+| Answer engine visibility and citability | an AEO tool |
+| Image alt text, Core Web Vitals, crawl budget | a technical SEO audit |
+
+Run the SEO planning first, write with this skill, then run the SEO finishing pass. This
+skill writes the words. It does not do the search work.
 
 Seven checks. Each one passes or fails, and a failure gets fixed before the text is
 written to the file.

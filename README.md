@@ -175,6 +175,24 @@ python3 ~/.claude/skills/write-right-skill/scripts/lint.py FILE \
 Use `--format json` to pipe it into something else. It exits 1 when a hard check fails, so
 it drops into a pre-commit hook or CI without any glue.
 
+## It is not an SEO skill
+
+The seven checks in `references/seo.md` are about the writing itself:
+
+- the opening, and whether it could belong to any article on the topic
+- the heading structure
+- whether the piece has anything of its own to say
+- how naturally the keyword sits in a sentence
+- reading signals, so the page is not a wall of text
+- whether every claim carries a real source
+
+The search work is a different job and it stays outside this skill. Keyword research,
+search intent, title tags, meta descriptions, schema markup, the real sitemap, what
+competing pages cover, answer engine visibility. None of that happens here.
+
+For a page that has to rank, do the search planning first, write with this skill, then do
+the search finishing pass. This skill writes the words.
+
 ## What it will not do
 
 The skill stays out of commit messages and code comments. Internal notes and chat replies
@@ -196,7 +214,7 @@ can decide what to do about it.
 | `references/precedence.md` | which rule wins, and four rulings that are settled |
 | `references/levels.md` | the formulas and the cap per format |
 | `references/ste100.md` | simplified technical English |
-| `references/seo.md` | seven search checks, for blogs and docs |
+| `references/seo.md` | seven article-quality checks for blogs and docs |
 | `references/examples.md` | thirteen before and after pairs |
 | `scripts/lint.py` | the measuring script, standard library only |
 | `tests/run.sh` | seven fixtures, three clean, three slop, one procedure |

@@ -18,6 +18,11 @@ a website or tool being built.
 **Do not use this for:** commit messages, code comments, internal notes, `HANDOFF.md`
 entries, chat replies, or anything that stays private.
 
+**This is not an SEO skill.** `references/seo.md` checks the writing, not the search work.
+Keyword research, title tags, meta descriptions, schema, the real sitemap and answer
+engine visibility all sit outside this skill. For a blog that has to rank, run the SEO
+planning before this skill and the SEO finishing pass after it.
+
 ## Prerequisites
 
 Check these first. If one is missing, say which and stop.

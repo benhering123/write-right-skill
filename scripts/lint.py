@@ -477,7 +477,8 @@ def analyse(lang, profile, raw_lines, banned):
     frags = []
     for sent in prose_sentences:
         ws = words_of(sent)
-        if len(ws) > 4 or sent.rstrip().endswith("?"):
+        # A colon lead-in introduces a list. It is not a fragment.
+        if len(ws) > 4 or sent.rstrip().endswith("?") or sent.rstrip().endswith(":"):
             continue
         if any(w.lower() in verbs for w in ws):
             continue
