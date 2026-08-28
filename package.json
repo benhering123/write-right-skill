@@ -1,6 +1,6 @@
 {
   "name": "write-right-skill",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Claude Code skill that writes publishable prose at a ninth-grade reading level, in simplified technical English for procedures, with every known AI writing pattern stripped out.",
   "bin": {
     "write-right-skill": "bin/install.js"
