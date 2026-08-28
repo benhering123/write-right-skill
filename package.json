@@ -1,0 +1,51 @@
+{
+  "name": "write-right-skill",
+  "version": "1.0.0",
+  "description": "A Claude Code skill that writes publishable prose at a ninth-grade reading level, in simplified technical English for procedures, with every known AI writing pattern stripped out.",
+  "bin": {
+    "write-right-skill": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "references/",
+    "scripts/",
+    "voice/",
+    "tests/",
+    "SKILL.md",
+    "AGENT.md",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "test": "bash tests/run.sh"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skill",
+    "agent-skill",
+    "writing",
+    "copywriting",
+    "readability",
+    "flesch-kincaid",
+    "plain-language",
+    "ai-detection",
+    "editing",
+    "asd-ste100",
+    "technical-writing"
+  ],
+  "author": "Ben Heringhaus",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benhering123/write-right-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/benhering123/write-right-skill/issues"
+  },
+  "homepage": "https://github.com/benhering123/write-right-skill#readme",
+  "engines": {
+    "node": ">=16"
+  }
+}

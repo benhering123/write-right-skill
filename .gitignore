@@ -1,0 +1,7 @@
+# Your own voice profile stays on your machine.
+voice/style-dna.md
+voice/voice-samples.md
+
+node_modules/
+.DS_Store
+*.backup-*

@@ -1,0 +1,16 @@
+write-right-skill
+MIT licensed. See LICENSE.
+
+Parts of references/banned.md adapt the phrase and structure tables from stop-slop
+(https://github.com/hardikpandya/stop-slop) by Hardik Pandya, MIT licensed.
+
+The catalogue of AI writing patterns was written from scratch for this project. The idea
+of cataloguing them, and the observation that they cluster, comes from the Wikipedia
+project on signs of AI writing. No text from that page is reproduced here.
+
+The simplified technical English rules are derived from the publicly documented
+principles of ASD-STE100. The standard's approved-word dictionary is copyrighted by the
+AeroSpace and Defence Industries Association of Europe and is not reproduced here.
+
+George Orwell's six rules come from "Politics and the English Language" (1946), which is
+in the public domain in most jurisdictions.
